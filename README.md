@@ -1,2 +1,2 @@
 # M5stack-tab5
-Shell about m5stack tab5 device
+Shell for m5stack tab5 device
